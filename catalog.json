@@ -1,0 +1,230 @@
+{
+  "schemaVersion": 1,
+  "region": "JP",
+  "revision": 3,
+  "games": [
+    {
+      "id": "852882903",
+      "name": "グラブル",
+      "reading": "ぐらぶる",
+      "aliases": [
+        "グランブルーファンタジー",
+        "ぐらんぶるーふぁんたじー",
+        "GBF",
+        "Granblue Fantasy"
+      ],
+      "url": "mobage-jp-12016007://",
+      "status": "verified",
+      "verifiedOn": "2026-12-25",
+      "verification": "iOSでの直接起動確認済み"
+    },
+    {
+      "id": "658511662",
+      "name": "モンスト",
+      "reading": "もんすと",
+      "aliases": [
+        "モンスターストライク",
+        "Monster Strike"
+      ],
+      "url": "monsterstrike-app://",
+      "status": "verified",
+      "verifiedOn": "2026-12-25",
+      "verification": "iOSでの直接起動確認済み"
+    },
+    {
+      "id": "493470467",
+      "name": "パズドラ",
+      "reading": "ぱずどら",
+      "aliases": [
+        "パズル＆ドラゴンズ",
+        "パズルアンドドラゴンズ",
+        "PAD",
+        "Puzzle & Dragons"
+      ],
+      "url": "puzzleanddragons://",
+      "status": "verified",
+      "verifiedOn": "2026-12-25",
+      "verification": "iOSでの直接起動確認済み"
+    },
+    {
+      "id": "951627670",
+      "name": "ドッカンバトル",
+      "reading": "どっかんばとる",
+      "aliases": [
+        "ドラゴンボールZ ドッカンバトル",
+        "ドラゴンボールZドッカンバトル",
+        "ドッカン",
+        "ドカバト",
+        "Dokkan Battle",
+        "DRAGON BALL Z DOKKAN BATTLE"
+      ],
+      "url": "dbzdokkan://",
+      "mark": "DB",
+      "tone": "rose",
+      "status": "verified",
+      "verifiedOn": "2026-12-25",
+      "verification": "iOSでの直接起動確認済み"
+    },
+    {
+      "id": "1517783697",
+      "name": "原神",
+      "reading": "げんしん",
+      "aliases": [
+        "Genshin Impact",
+        "Genshin"
+      ],
+      "url": "genshin://",
+      "mark": "原",
+      "tone": "ice",
+      "status": "verified",
+      "verifiedOn": "2026-12-25",
+      "verification": "iOSでの直接起動確認済み"
+    },
+    {
+      "id": "1325457827",
+      "name": "ウマ娘",
+      "reading": "うまむすめ",
+      "aliases": [
+        "ウマ娘 プリティーダービー",
+        "うまむすめ ぷりてぃーだーびー",
+        "Uma Musume",
+        "Umamusume"
+      ],
+      "url": "umamusume://",
+      "mark": "ウ",
+      "tone": "rose",
+      "status": "verified",
+      "verifiedOn": "2026-12-25",
+      "verification": "iOSでの直接起動確認済み"
+    },
+    {
+      "id": "1094591345",
+      "name": "Pokémon GO",
+      "reading": "ぽけもんごー",
+      "aliases": [
+        "ポケモンGO",
+        "Pokemon GO",
+        "ポケGO",
+        "ポケゴー"
+      ],
+      "url": "pokemongo://",
+      "mark": "GO",
+      "tone": "violet",
+      "status": "trial"
+    },
+    {
+      "id": "479516143",
+      "name": "Minecraft",
+      "reading": "まいんくらふと",
+      "aliases": [
+        "マイクラ",
+        "マインクラフト",
+        "Minecraft PE"
+      ],
+      "url": "minecraft://",
+      "mark": "MC",
+      "tone": "ice",
+      "status": "trial"
+    },
+    {
+      "id": "431946152",
+      "name": "Roblox",
+      "reading": "ろぶろっくす",
+      "aliases": [
+        "ロブロックス",
+        "ロブロ"
+      ],
+      "url": "robloxmobile://",
+      "mark": "RB",
+      "tone": "rose",
+      "status": "trial"
+    },
+    {
+      "id": "1053012308",
+      "name": "クラロワ",
+      "reading": "くらろわ",
+      "aliases": [
+        "クラッシュ・ロワイヤル",
+        "クラッシュロワイヤル",
+        "Clash Royale"
+      ],
+      "url": "clashroyale://",
+      "mark": "CR",
+      "tone": "violet",
+      "status": "trial"
+    },
+    {
+      "id": "529479190",
+      "name": "クラクラ",
+      "reading": "くらくら",
+      "aliases": [
+        "クラッシュ・オブ・クラン",
+        "クラッシュオブクラン",
+        "Clash of Clans",
+        "CoC"
+      ],
+      "url": "clashofclans://",
+      "mark": "CoC",
+      "tone": "ice",
+      "status": "trial"
+    },
+    {
+      "id": "1015521325",
+      "name": "Fate/GO",
+      "reading": "ふぇいとぐらんどおーだー",
+      "aliases": [
+        "FGO",
+        "Fate/Grand Order",
+        "フェイト グランドオーダー"
+      ],
+      "url": "fgoadstore://",
+      "mark": "FGO",
+      "tone": "violet",
+      "status": "trial"
+    },
+    {
+      "id": "547145938",
+      "name": "にゃんこ",
+      "reading": "にゃんこだいせんそう",
+      "aliases": [
+        "にゃんこ大戦争",
+        "The Battle Cats"
+      ],
+      "url": "ponos-battlecats://",
+      "mark": "猫",
+      "tone": "ice",
+      "status": "trial"
+    },
+    {
+      "id": "6479970832",
+      "name": "Pokémon Card",
+      "reading": "ぽけもんかーど",
+      "aliases": [
+        "ポケポケ",
+        "ポケモンカード",
+        "Pokémon TCG Pocket",
+        "Pokemon TCG Pocket"
+      ],
+      "url": "pokemontcgp://",
+      "mark": "TCG",
+      "tone": "rose",
+      "status": "trial"
+    },
+    {
+      "id": "1489932710",
+      "name": "プロセカ",
+      "reading": "ぷろせか",
+      "aliases": [
+        "プロジェクトセカイ",
+        "プロジェクトセカイ カラフルステージ！ feat. 初音ミク",
+        "Project Sekai"
+      ],
+      "url": "com.sega.pjsekai.jump://",
+      "mark": "音",
+      "tone": "violet",
+      "status": "verified",
+      "verifiedOn": "2026-12-25",
+      "verification": "iOSでの直接起動確認済み"
+    }
+  ]
+}
