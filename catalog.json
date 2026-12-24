@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "region": "JP",
-  "revision": 6,
+  "revision": 7,
   "games": [
     {
       "id": "852882903",
@@ -180,8 +180,10 @@
       "url": "fategrandorder://",
       "mark": "FGO",
       "tone": "violet",
-      "status": "trial",
-      "source": "https://w.atwiki.jp/iphone-urlscheme/pages/19.html"
+      "status": "verified",
+      "source": "https://w.atwiki.jp/iphone-urlscheme/pages/19.html",
+      "verifiedOn": "2026-12-25",
+      "verification": "iOSでの直接起動確認済み"
     },
     {
       "id": "547145938",
