@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "region": "JP",
-  "revision": 4,
+  "revision": 5,
   "games": [
     {
       "id": "852882903",
@@ -236,9 +236,11 @@
         "アマングアス"
       ],
       "url": "amongus://",
-      "status": "trial",
+      "status": "verified",
       "mark": "AU",
-      "tone": "rose"
+      "tone": "rose",
+      "verifiedOn": "2026-12-25",
+      "verification": "iOSでの直接起動確認済み"
     }
   ]
 }
