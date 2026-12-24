@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "region": "JP",
-  "revision": 5,
+  "revision": 6,
   "games": [
     {
       "id": "852882903",
@@ -177,10 +177,11 @@
         "Fate/Grand Order",
         "フェイト グランドオーダー"
       ],
-      "url": "fgoadstore://",
+      "url": "fategrandorder://",
       "mark": "FGO",
       "tone": "violet",
-      "status": "trial"
+      "status": "trial",
+      "source": "https://w.atwiki.jp/iphone-urlscheme/pages/19.html"
     },
     {
       "id": "547145938",
