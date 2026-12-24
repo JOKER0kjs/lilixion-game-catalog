@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "region": "JP",
-  "revision": 3,
+  "revision": 4,
   "games": [
     {
       "id": "852882903",
@@ -225,6 +225,20 @@
       "status": "verified",
       "verifiedOn": "2026-12-25",
       "verification": "iOSでの直接起動確認済み"
+    },
+    {
+      "id": "1351168404",
+      "name": "Among Us",
+      "reading": "あもんぐあす",
+      "aliases": [
+        "Among Us!",
+        "アモングアス",
+        "アマングアス"
+      ],
+      "url": "amongus://",
+      "status": "trial",
+      "mark": "AU",
+      "tone": "rose"
     }
   ]
 }
