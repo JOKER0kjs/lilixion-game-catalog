@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "region": "JP",
-  "revision": 7,
+  "revision": 8,
   "games": [
     {
       "id": "852882903",
@@ -244,6 +244,51 @@
       "tone": "rose",
       "verifiedOn": "2026-12-25",
       "verification": "iOSでの直接起動確認済み"
+    },
+    {
+      "id": "1516559313",
+      "name": "DQタクト",
+      "reading": "でぃーきゅーたくと",
+      "aliases": [
+        "ドラゴンクエストタクト",
+        "ドラクエタクト",
+        "Dragon Quest Tact"
+      ],
+      "url": "dragonquesttact://",
+      "status": "trial",
+      "mark": "DQ",
+      "tone": "ice",
+      "source": "https://urlschemesiphone.information.jp/page/2/?cat=-1"
+    },
+    {
+      "id": "1462117269",
+      "name": "Sky",
+      "reading": "すかい",
+      "aliases": [
+        "Sky 星を紡ぐ子どもたち",
+        "星を紡ぐ子どもたち",
+        "Sky Children of the Light"
+      ],
+      "url": "sky://",
+      "status": "trial",
+      "mark": "SKY",
+      "tone": "violet",
+      "source": "https://urlschemesiphone.information.jp/s/"
+    },
+    {
+      "id": "724594093",
+      "name": "ツムツム",
+      "reading": "つむつむ",
+      "aliases": [
+        "LINE：ディズニー ツムツム",
+        "ディズニーツムツム",
+        "Disney Tsum Tsum"
+      ],
+      "url": "line3rdp.com.linecorp.lgtmtm://",
+      "status": "trial",
+      "mark": "ツ",
+      "tone": "rose",
+      "source": "https://urlschemesiphone.information.jp/category/abcdefg/page/4/"
     }
   ]
 }
