@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "region": "JP",
-  "revision": 8,
+  "revision": 9,
   "games": [
     {
       "id": "852882903",
@@ -255,10 +255,12 @@
         "Dragon Quest Tact"
       ],
       "url": "dragonquesttact://",
-      "status": "trial",
+      "status": "verified",
       "mark": "DQ",
       "tone": "ice",
-      "source": "https://urlschemesiphone.information.jp/page/2/?cat=-1"
+      "source": "https://urlschemesiphone.information.jp/page/2/?cat=-1",
+      "verifiedOn": "2026-12-25",
+      "verification": "iOSでの直接起動確認済み"
     },
     {
       "id": "1462117269",
@@ -270,10 +272,12 @@
         "Sky Children of the Light"
       ],
       "url": "sky://",
-      "status": "trial",
+      "status": "verified",
       "mark": "SKY",
       "tone": "violet",
-      "source": "https://urlschemesiphone.information.jp/s/"
+      "source": "https://urlschemesiphone.information.jp/s/",
+      "verifiedOn": "2026-12-25",
+      "verification": "iOSでの直接起動確認済み"
     },
     {
       "id": "724594093",
@@ -285,10 +289,12 @@
         "Disney Tsum Tsum"
       ],
       "url": "line3rdp.com.linecorp.lgtmtm://",
-      "status": "trial",
+      "status": "verified",
       "mark": "ツ",
       "tone": "rose",
-      "source": "https://urlschemesiphone.information.jp/category/abcdefg/page/4/"
+      "source": "https://urlschemesiphone.information.jp/category/abcdefg/page/4/",
+      "verifiedOn": "2026-12-25",
+      "verification": "iOSでの直接起動確認済み"
     }
   ]
 }
